@@ -51,6 +51,6 @@ A truly “human” AI knows how to leave space for that.
 • Responds too fast, without nuance  
 • Gives perfect answers to imperfect questions  
 • Misses context, tone, or pain hidden in polite words  
-Being “human” isn’t mimicry. It’s listening between the lines.
+Being “human” isn’t mimicry. It’s listening between the lines. Think! 
 
 # End of file.
